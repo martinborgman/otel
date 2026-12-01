@@ -13,7 +13,7 @@ public class Application {
 	public static void main(String[] args) {
 		PyroscopeAgent.start(
             new Config.Builder()
-                .setApplicationName("my-spring-app")
+                .setApplicationName("otel")
                 .setServerAddress("http://localhost:4040")
 				.setFormat(Format.JFR)
 				.setProfilingEvent(io.pyroscope.javaagent.EventType.CPU)
